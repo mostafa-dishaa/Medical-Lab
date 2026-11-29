@@ -1,0 +1,428 @@
+/* ==============================
+   1. Header
+============================== */
+.header {
+    width: 94%;
+    margin: 15px auto 0;
+    padding: 14px 0;
+    background-color: var(--navy-blue);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(6, 38, 76, 0.12);
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* ==============================
+   2. Social Media
+============================== */
+.header-social {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-social a {
+    color: var(--white);
+    font-size: 17px;
+    transition: var(--transition);
+}
+
+/* Facebook */
+.header-social a[aria-label="Facebook"]:hover {
+    color: #1877F2;
+    transform: translateY(-3px);
+}
+
+/* Instagram */
+.header-social a[aria-label="Instagram"]:hover {
+    color: #E4405F;
+    transform: translateY(-3px);
+}
+
+/* YouTube */
+.header-social a[aria-label="YouTube"]:hover {
+    color: #FF0000;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   3. Contact Information
+============================== */
+.header-contact {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.header-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.header-contact-item i {
+    font-size: 16px;
+}
+
+.header-contact-item:hover {
+    color: var(--light-blue);
+}
+
+/* ==============================
+   4. WhatsApp
+============================== */
+.header-contact-item.whatsapp i {
+    color: #25D366;
+    font-size: 19px;
+}
+
+.header-contact-item:not(:last-child) {
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+    padding-left: 28px;
+}
+
+/* ==============================
+   Navbar
+============================== */
+.navbar {
+    width: 100%;
+    padding: 12px 0;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Brand */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    direction: rtl;
+    flex-shrink: 0;
+}
+
+.navbar-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.navbar-brand-info {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+}
+
+.navbar-brand-info h3 {
+    color: var(--navy-blue);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.navbar-brand-info h4 {
+    color: var(--medical-blue);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Navigation Links */
+.navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.navbar-links a {
+    position: relative;
+    color: var(--navy-blue);
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.navbar-links a::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background-color: var(--medical-blue);
+    transition: var(--transition);
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+    color: var(--medical-blue);
+}
+
+.navbar-links a:hover::after,
+.navbar-links a.active::after {
+    width: 100%;
+}
+
+/* Contact Button */
+.navbar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    background-color: var(--medical-blue);
+    color: var(--white);
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+.navbar-btn:hover {
+    background-color: var(--navy-blue);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   Responsive Design
+============================== */
+/* Tablets */
+@media (max-width: 992px) {
+    .header {
+        width: 96%;
+        padding: 12px 0;
+    }
+
+    .header .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header-contact {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-contact-item {
+        font-size: 12px;
+    }
+
+    .header-contact-item:not(:last-child) {
+        padding-left: 15px;
+    }
+
+    .header-social {
+        gap: 15px;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 18px;
+    }
+
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar-links a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .navbar-btn {
+        padding: 10px 14px;
+    }
+}
+
+
+/* Small Tablets and Large Phones */
+@media (max-width: 768px) {
+    .header {
+        margin-top: 10px;
+        padding: 12px 0;
+    }
+
+    .header .container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-contact {
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .header-contact-item {
+        font-size: 12px;
+    }
+
+    .header-contact-item:not(:last-child) {
+        padding-left: 12px;
+    }
+
+    .header-social {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar {
+        padding: 10px 0;
+    }
+
+    .navbar .container {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar-brand {
+        justify-content: center;
+    }
+
+    .navbar-brand img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .navbar-brand-info h3 {
+        font-size: 15px;
+    }
+
+    .navbar-brand-info h4 {
+        font-size: 11px;
+    }
+
+    .navbar-links {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 22px;
+        order: 3;
+    }
+
+    .navbar-links a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .navbar-links a::after {
+        bottom: -5px;
+    }
+
+    .navbar-btn {
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+    .header {
+        width: 96%;
+        margin-top: 8px;
+        padding: 10px 0;
+        border-radius: 9px;
+    }
+
+    .header .container {
+        gap: 10px;
+    }
+
+    .header-contact {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .header-contact-item {
+        font-size: 11px;
+        white-space: normal;
+    }
+
+    .header-contact-item:not(:last-child) {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .header-contact-item i {
+        font-size: 14px;
+    }
+
+    .header-contact-item.whatsapp i {
+        font-size: 17px;
+    }
+
+    .header-social {
+        gap: 20px;
+    }
+
+    .header-social a {
+        font-size: 16px;
+    }
+
+    .navbar {
+        padding: 8px 0;
+    }
+
+    .navbar .container {
+        gap: 14px;
+    }
+
+    .navbar-brand {
+        gap: 7px;
+    }
+
+    .navbar-brand img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .navbar-brand-info h3 {
+        font-size: 13px;
+    }
+
+    .navbar-brand-info h4 {
+        font-size: 10px;
+    }
+
+    .navbar-links {
+        gap: 13px 17px;
+        padding: 5px 0;
+    }
+
+    .navbar-links a {
+        font-size: 12px;
+    }
+
+    .navbar-btn {
+        gap: 5px;
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    .navbar-btn i {
+        font-size: 12px;
+    }
+}

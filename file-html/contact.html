@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معمل التحاليل الطبية - خدمات التحاليل والفحوصات الطبية">
+    <title>معمل التحاليل الطبية | Medical-Lab</title>
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../file-css/style.css">
+    <link rel="stylesheet" href="../file-css/header.css">
+    <link rel="stylesheet" href="../file-css/footer.css">
+    <link rel="stylesheet" href="../file-css/contact.css">
+</head>
+
+<body>
+    <!-- ==============================
+                 Header
+            ============================== -->
+    <header class="header">
+
+        <div class="container">
+            <!-- Social Media -->
+            <div class="header-social">
+                <a href="#" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" target="_blank" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="header-contact">
+
+                <div class="header-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>الشيخ زايد - الحي السابع</span>
+                </div>
+
+                <a href="#" class="header-contact-item whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+
+                <a href="tel:0123456789" class="header-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>0123456789</span>
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==============================
+                 Navbar
+            ============================== -->
+    <nav class="navbar">
+
+        <div class="container">
+
+            <!-- Brand -->
+            <a href="index.html" class="navbar-brand">
+
+                <img src="../Images/Main/Gemini_Generated_Image_92p7ph92p7ph92p7-removebg-preview.png"
+                    alt="شعار معمل التحاليل الطبية">
+
+                <div class="navbar-brand-info">
+                    <h3>معمل التحاليل الطبية</h3>
+                    <h4>Medical-Lab</h4>
+                </div>
+
+            </a>
+
+            <!-- Navigation Links -->
+            <div class="navbar-links">
+
+                <a href="index.html">الرئيسية</a>
+
+                <a href="about.html">من نحن</a>
+
+                <a href="doctor.html">الأطباء</a>
+
+                <a href="services.html">خدماتنا</a>
+
+                <a href="contact.html" class="active">تواصل معنا</a>
+
+            </div>
+
+            <!-- Contact Button -->
+            <a href="contact.html" class="navbar-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                تواصل معنا
+            </a>
+
+        </div>
+
+    </nav>
+
+    <main>
+        <!-- ==============================
+                    Contact Us
+                ============================== -->
+        <section class="contact-hero">
+            <div class="contact-hero-overlay"></div>
+            <div class="container">
+                <div class="contact-hero-content">
+                    <h1>تواصل معنا</h1>
+                </div>
+            </div>
+        </section>
+
+
+<!-- ==============================
+     Contact Form Section
+============================== -->
+
+<section class="contact-form-section">
+
+    <div class="container">
+
+        <div class="contact-section-heading">
+            <span>تواصل معنا</span>
+            <h2>يسعدنا استقبال رسائلك</h2>
+            <p>يمكنك إرسال استفسارك وسنتواصل معك في أقرب وقت ممكن.</p>
+        </div>
+
+        <div class="contact-form-wrapper">
+
+            <form class="contact-form">
+
+                <div class="form-group">
+                    <label for="contactName">الاسم بالكامل</label>
+                    <input type="text" id="contactName" placeholder="أدخل اسمك بالكامل" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactPhone">رقم الهاتف</label>
+                    <input type="tel" id="contactPhone" placeholder="أدخل رقم هاتفك" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">البريد الإلكتروني</label>
+                    <input type="email" id="contactEmail" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactSubject">موضوع الرسالة</label>
+                    <input type="text" id="contactSubject" placeholder="موضوع رسالتك" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="contactMessage">رسالتك</label>
+                    <textarea id="contactMessage" rows="6" placeholder="اكتب رسالتك هنا..."></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    إرسال الرسالة
+                </button>
+
+                <div class="form-success-message" id="formSuccessMessage">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>تم إرسال رسالتك بنجاح، وسيتم التواصل معك في أقرب وقت.</span>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==============================
+     Working Hours Section
+============================== -->
+
+<section class="working-hours-section">
+
+    <div class="container">
+
+        <div class="contact-section-heading">
+            <span>مواعيدنا</span>
+            <h2>أوقات العمل والاستقبال</h2>
+            <p>نحرص على استقبالكم وتقديم خدماتنا في الأوقات التالية.</p>
+        </div>
+
+        <div class="working-hours-wrapper">
+
+            <!-- Working Hours -->
+            <div class="working-hours-card">
+
+                <div class="working-hours-title">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>مواعيد العمل</h3>
+                </div>
+
+                <div class="working-hours-list">
+
+                    <div class="working-hours-item">
+                        <span>السبت - الخميس</span>
+                        <strong>8:00 صباحًا - 10:00 مساءً</strong>
+                    </div>
+
+                    <div class="working-hours-item">
+                        <span>يوم الجمعة</span>
+                        <strong>2:00 ظهرًا - 10:00 مساءً</strong>
+                    </div>
+
+                </div>
+
+                <div class="working-hours-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>نستقبلكم طوال أيام الأسبوع</span>
+                </div>
+
+            </div>
+
+            <!-- Additional Information -->
+            <div class="working-hours-info">
+
+                <div class="working-info-item">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <h4>الحجز والاستفسار</h4>
+                        <p>يمكنك التواصل معنا للاستفسار عن الخدمات ومواعيد التحاليل.</p>
+                    </div>
+                </div>
+
+                <div class="working-info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>موقع المعمل</h4>
+                        <p>الشيخ زايد - الحي السابع.</p>
+                    </div>
+                </div>
+
+                <div class="working-info-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <div>
+                        <h4>خدمة العملاء</h4>
+                        <p>يسعدنا الرد على استفساراتكم خلال مواعيد العمل.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ==============================
+         Contact Banner Image
+    ============================== -->
+    <section class="contact-banner">
+        <img src="../Images/Main/Screenshot 2026-11-28 043714.png" alt="معمل التحاليل الطبية">
+    </section>
+
+    </main>
+
+    <!-- ==============================
+             Footer
+        ============================== -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <img src="../Images/Main/Gemini_Generated_Image_92p7ph92p7ph92p7-removebg-preview.png"
+                        alt="شعار معمل التحاليل الطبية">
+
+                    <div class="footer-brand-info">
+                        <h3>معمل التحاليل الطبية</h3>
+                        <h4>Medical-Lab</h4>
+                    </div>
+
+                </div>
+
+
+                <!-- Navigation Links -->
+                <nav class="footer-nav">
+
+                    <a href="index.html">الرئيسية</a>
+
+                    <a href="about.html">من نحن</a>
+
+                    <a href="services.html">خدماتنا</a>
+
+                    <a href="#location">موقعنا</a>
+
+                    <a href="contact.html">تواصل معنا</a>
+
+                </nav>
+
+
+                <!-- Social Media -->
+                <div class="footer-social">
+
+                    <a href="#" target="_blank" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" target="_blank" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>
+                    جميع الحقوق محفوظة ©.......معمل التحاليل الطبية
+                </p>
+            </div>
+
+        </div>
+    </footer>
+    <script src="../file-js/main.js"></script>
+</body>
+
+</html>

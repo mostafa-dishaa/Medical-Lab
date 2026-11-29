@@ -1,0 +1,248 @@
+/* ==============================
+   1. Hero Section
+============================== */
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border: none;
+    border-radius: 0;
+    background-image: url("../Images/Main/Gemini_Generated_Image_raljxfraljxfralj.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ==============================
+   3. Hero Content
+============================== */
+.hero .container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 35%;
+    text-align: right;
+    direction: rtl;
+    margin-left: -80px;
+    margin-right: auto;
+}
+
+/* Main Heading */
+.hero-content h1 {
+    color: var(--navy-blue);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+/* Sub Heading */
+.hero-content h2 {
+    color: var(--medical-blue);
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.hero-content p {
+    color: #000000;
+    font-size: 20px;
+    font-weight: 700;
+    /* line-height: 2; */
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   4. Hero Buttons
+============================== */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.hero-btn i {
+    font-size: 16px;
+}
+
+/* Primary Button */
+.primary-btn {
+    background-color: var(--medical-blue);
+    color: var(--white);
+    border: 2px solid var(--medical-blue);
+}
+
+.primary-btn:hover {
+    background-color: var(--navy-blue);
+    border-color: var(--navy-blue);
+    transform: translateY(-3px);
+}
+
+/* Secondary Button */
+.secondary-btn {
+    background-color: var(--white);
+    color: var(--navy-blue);
+    border: 2px solid var(--navy-blue);
+}
+
+.secondary-btn:hover {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .hero {
+        min-height: 480px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 45%;
+        margin-left: -30px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h2 {
+        font-size: 21px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-btn {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+}
+
+
+/* Small Tablets and Large Phones */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 420px;
+        background-position: center;
+    }
+
+    .hero .container {
+        justify-content: center;
+    }
+
+    .hero-content {
+        width: 65%;
+        margin-left: 0;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-btn {
+        padding: 10px 17px;
+        font-size: 13px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+    .hero {
+        min-height: 380px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+
+    .hero-content h2 {
+        font-size: 17px;
+        line-height: 1.6;
+        margin-bottom: 12px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+        line-height: 1.9;
+        margin-bottom: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero-btn {
+        width: 85%;
+        max-width: 250px;
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+    .hero-btn i {
+        font-size: 14px;
+    }
+}

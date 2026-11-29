@@ -1,0 +1,341 @@
+/* ==============================
+   1. About Hero
+============================== */
+.about-hero {
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("../Images/Main/Screenshot 2026-11-28 010645.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Content */
+.about-hero .container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    direction: rtl;
+}
+
+.about-hero-content {
+    width: 100%;
+    text-align: right;
+}
+
+.about-hero-content h1 {
+    color: var(--white);
+    font-size: 3rem;
+    font-weight: 800;
+    text-align: right;
+}
+
+/* ==============================
+   2. About Information Section
+============================== */
+.about-info {
+    width: 100%;
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+/* Grid Layout */
+.about-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 0.75fr;
+    align-items: center;
+    gap: 35px;
+    direction: rtl;
+}
+
+/* ==============================
+   3. Laboratory Image
+============================== */
+.about-info-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.about-info-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.about-info-image img:hover {
+    transform: scale(1.04);
+}
+
+/* ==============================
+   4. Laboratory Information
+============================== */
+.about-info-content {
+    direction: rtl;
+    text-align: right;
+}
+
+.about-info-content h1 {
+    color: var(--navy-blue);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.about-info-content > p {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+/* Features */
+.about-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--navy-blue);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.about-feature i {
+    color: var(--medical-blue);
+    font-size: 19px;
+}
+
+/* ==============================
+   5. Laboratory Statistics
+============================== */
+.about-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-right: 25px;
+    border-right: 2px solid var(--border-color);
+    direction: rtl;
+}
+
+/* Statistics Cards */
+.about-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 110px;
+    padding: 12px;
+    background-color: var(--background);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.about-stat-card:hover {
+    background-color: var(--light-blue);
+    border-color: var(--medical-blue);
+    transform: translateX(-4px);
+}
+
+.about-stat-card i {
+    color: var(--medical-blue);
+    font-size: 23px;
+}
+
+.about-stat-card h3 {
+    color: var(--navy-blue);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.about-stat-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+/* Tablets */
+@media (max-width: 992px) {
+    .about-hero {
+        min-height: 220px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .about-info {
+        padding: 60px 0;
+    }
+
+    .about-info-grid {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 30px;
+    }
+
+    .about-info-image {
+        height: 350px;
+    }
+
+    .about-info-content h1 {
+        font-size: 26px;
+    }
+
+    .about-stats {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: center;
+        padding-right: 0;
+        padding-top: 25px;
+        border-right: none;
+        border-top: 2px solid var(--border-color);
+    }
+
+    .about-stat-card {
+        flex: 1;
+        min-height: 120px;
+    }
+
+}
+
+/* Small Tablets and Large Phones */
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 190px;
+        background-position: center;
+    }
+
+    .about-hero-content h1 {
+        font-size: 2.1rem;
+    }
+
+    .about-info {
+        padding: 50px 0;
+    }
+
+    .about-info-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-info-image {
+        height: 320px;
+    }
+
+    .about-info-content h1 {
+        font-size: 25px;
+    }
+
+    .about-info-content > p {
+        font-size: 14px;
+    }
+
+    .about-feature {
+        font-size: 14px;
+    }
+
+    .about-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 10px;
+    }
+
+    .about-stat-card {
+        min-height: 115px;
+        padding: 10px 5px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+    .about-hero {
+        min-height: 160px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 1.7rem;
+    }
+
+    .about-info {
+        padding: 40px 0;
+    }
+
+    .about-info-grid {
+        gap: 22px;
+    }
+
+    .about-info-image {
+        height: 250px;
+        border-radius: 12px;
+    }
+
+    .about-info-content h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .about-info-content > p {
+        font-size: 13px;
+        line-height: 1.9;
+        margin-bottom: 18px;
+    }
+
+    .about-features {
+        gap: 12px;
+    }
+
+    .about-feature {
+        align-items: flex-start;
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .about-feature i {
+        font-size: 16px;
+        margin-top: 4px;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding-top: 20px;
+    }
+
+    .about-stat-card {
+        min-height: 105px;
+        padding: 10px 5px;
+    }
+
+    .about-stat-card i {
+        font-size: 20px;
+    }
+
+    .about-stat-card h3 {
+        font-size: 20px;
+    }
+
+    .about-stat-card p {
+        font-size: 11px;
+    }
+}

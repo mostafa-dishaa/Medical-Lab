@@ -1,0 +1,403 @@
+/* ==============================
+   1. doctor Hero
+============================== */
+.doctor-hero {
+    position: relative;
+    width: 100%;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("../Images/Doctor/pexels-etatics-inc-252430999-12585206.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Content */
+.doctor-hero .container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    direction: rtl;
+}
+
+.doctor-hero-content {
+    width: 100%;
+    text-align: right;
+}
+
+.doctor-hero-content h1 {
+    color: var(--navy-blue);
+    font-size: 2rem;
+    font-weight: 900;
+    text-align: right;
+    margin-right: -100px;
+}
+
+
+/* ==============================
+   2. Doctor Profile Section
+============================== */
+.doctor-profile {
+    width: 100%;
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+/* Grid Layout */
+.doctor-profile-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.4fr;
+    align-items: center;
+    gap: 55px;
+    direction: rtl;
+}
+
+/* Doctor Image */
+.doctor-profile-image {
+    width: 100%;
+    height: 520px;
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 5px solid var(--light-blue);
+    box-shadow: 0 10px 30px rgba(6, 38, 76, 0.10);
+}
+
+.doctor-profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.doctor-profile-image img:hover {
+    transform: scale(1.04);
+}
+
+/* Doctor Information */
+.doctor-profile-content {
+    direction: rtl;
+    text-align: right;
+}
+
+.doctor-subtitle {
+    display: inline-block;
+    padding: 5px 14px;
+    margin-bottom: 12px;
+    background-color: var(--light-blue);
+    color: var(--medical-blue);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.doctor-profile-content h2 {
+    color: var(--navy-blue);
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.doctor-profile-content > h3 {
+    color: var(--medical-blue);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.doctor-description {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+/* Qualifications */
+.doctor-qualifications {
+    padding: 18px 20px;
+    margin-bottom: 25px;
+    background-color: var(--background);
+    border-right: 4px solid var(--medical-blue);
+    border-radius: 8px;
+}
+
+.doctor-qualifications h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--navy-blue);
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.doctor-qualifications h4 i {
+    color: var(--medical-blue);
+    font-size: 19px;
+}
+
+.doctor-qualifications ul {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.doctor-qualifications li {
+    position: relative;
+    padding-right: 22px;
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.doctor-qualifications li::before {
+    content: "\f00c";
+    position: absolute;
+    right: 0;
+    top: 3px;
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: var(--medical-blue);
+    font-size: 12px;
+}
+
+/* Vision & Mission */
+.doctor-values {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.doctor-value-card {
+    padding: 20px;
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.doctor-value-card:hover {
+    background-color: var(--light-blue);
+    border-color: var(--medical-blue);
+    transform: translateY(-5px);
+}
+
+.doctor-value-card > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 12px;
+    background-color: var(--light-blue);
+    color: var(--medical-blue);
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.doctor-value-card h4 {
+    color: var(--navy-blue);
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.doctor-value-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+/* Tablets */
+@media (max-width: 992px) {
+    .doctor-hero {
+        min-height: 140px;
+    }
+
+    .doctor-hero-content h1 {
+        margin-right: -50px;
+        font-size: 1.8rem;
+    }
+
+    .doctor-profile {
+        padding: 60px 0;
+    }
+
+    .doctor-profile-grid {
+        grid-template-columns: 0.9fr 1.2fr;
+        gap: 30px;
+    }
+
+    .doctor-profile-image {
+        height: 450px;
+    }
+
+    .doctor-profile-content h2 {
+        font-size: 29px;
+    }
+
+    .doctor-description {
+        font-size: 14px;
+    }
+
+    .doctor-qualifications {
+        padding: 15px;
+    }
+
+    .doctor-values {
+        gap: 12px;
+    }
+
+    .doctor-value-card {
+        padding: 15px;
+    }
+}
+
+/* Small Tablets and Large Phones */
+@media (max-width: 768px) {
+    .doctor-hero {
+        min-height: 130px;
+        background-position: center;
+    }
+
+    .doctor-hero-content h1 {
+        margin-right: 0;
+        font-size: 1.7rem;
+    }
+
+    .doctor-profile {
+        padding: 50px 0;
+    }
+
+    .doctor-profile-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .doctor-profile-image {
+        height: 450px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .doctor-profile-content h2 {
+        font-size: 28px;
+    }
+
+    .doctor-profile-content > h3 {
+        font-size: 16px;
+    }
+
+    .doctor-description {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .doctor-qualifications {
+        margin-bottom: 20px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+    .doctor-hero {
+        min-height: 110px;
+    }
+
+    .doctor-hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .doctor-profile {
+        padding: 40px 0;
+    }
+
+    .doctor-profile-grid {
+        gap: 22px;
+    }
+
+    .doctor-profile-image {
+        height: 350px;
+        border-width: 4px;
+        border-radius: 13px;
+    }
+
+    .doctor-subtitle {
+        font-size: 11px;
+        padding: 5px 11px;
+        margin-bottom: 9px;
+    }
+
+    .doctor-profile-content h2 {
+        font-size: 24px;
+    }
+
+    .doctor-profile-content > h3 {
+        font-size: 14px;
+        margin-bottom: 13px;
+    }
+
+    .doctor-description {
+        font-size: 13px;
+        line-height: 1.9;
+        margin-bottom: 18px;
+    }
+
+    .doctor-qualifications {
+        padding: 14px 12px;
+        margin-bottom: 18px;
+        border-right-width: 3px;
+    }
+
+    .doctor-qualifications h4 {
+        font-size: 15px;
+        gap: 8px;
+    }
+
+    .doctor-qualifications h4 i {
+        font-size: 17px;
+    }
+
+    .doctor-qualifications li {
+        font-size: 12px;
+        padding-right: 19px;
+    }
+
+    .doctor-qualifications li::before {
+        font-size: 11px;
+    }
+
+    .doctor-values {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .doctor-value-card {
+        padding: 16px;
+    }
+
+    .doctor-value-card > i {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+        margin-bottom: 9px;
+    }
+
+    .doctor-value-card h4 {
+        font-size: 15px;
+    }
+
+    .doctor-value-card p {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,643 @@
+/* ==============================
+   1. contact Us
+============================== */
+.contact-hero {
+    position: relative;
+    width: 100%;
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-image: url("../Images/Main/pexels-carlos-garcia-201205987-18725478.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Overlay */
+.contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgb(121 179 243 / 50%);
+    z-index: 1;
+}
+
+/* Content */
+.contact-hero .container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-hero-content {
+    width: 100%;
+    text-align: center;
+}
+
+.contact-hero-content h1 {
+    color: var(--navy-blue);
+    font-size: 2.2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.contact-hero-content p {
+    color: var(--navy-blue);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ==============================
+   2. Contact Form Section
+============================== */
+.contact-form-section {
+    width: 100%;
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.contact-section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.contact-section-heading > span {
+    display: inline-block;
+    padding: 6px 18px;
+    margin-bottom: 12px;
+    background-color: var(--light-blue);
+    color: var(--medical-blue);
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.contact-section-heading h2 {
+    color: var(--navy-blue);
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.contact-section-heading p {
+    color: var(--muted-color);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+.contact-form-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: var(--background);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(6, 38, 76, 0.05);
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: var(--navy-blue);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background-color: var(--white);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.form-group input {
+    height: 50px;
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--muted-color);
+    opacity: 0.7;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--medical-blue);
+    box-shadow: 0 0 0 3px rgba(8, 123, 203, 0.1);
+}
+
+.contact-submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 200px;
+    padding: 13px 20px;
+    background-color: var(--medical-blue);
+    color: var(--white);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.contact-submit-btn:hover {
+    background-color: var(--navy-blue);
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   3. Working Hours Section
+============================== */
+.working-hours-section {
+    width: 100%;
+    padding: 80px 0;
+    background-color: var(--background);
+}
+
+.working-hours-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Working Hours Card */
+.working-hours-card {
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(6, 38, 76, 0.04);
+}
+
+.working-hours-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.working-hours-title > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: var(--light-blue);
+    color: var(--medical-blue);
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.working-hours-title h3 {
+    color: var(--navy-blue);
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.working-hours-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.working-hours-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.working-hours-item span {
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.working-hours-item strong {
+    color: var(--medical-blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.working-hours-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: var(--light-blue);
+    border-radius: 8px;
+}
+
+.working-hours-status i {
+    color: #198754;
+    font-size: 17px;
+}
+
+.working-hours-status span {
+    color: var(--navy-blue);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Additional Information */
+.working-hours-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(6, 38, 76, 0.04);
+}
+
+.working-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.working-info-item:hover {
+    background-color: var(--light-blue);
+    transform: translateX(-5px);
+}
+
+.working-info-item > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    background-color: var(--light-blue);
+    color: var(--medical-blue);
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.working-info-item h4 {
+    color: var(--navy-blue);
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.working-info-item p {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+/* ==============================
+   4. Contact Banner
+============================== */
+.contact-banner {
+    width: 100%;
+    height: 750px;
+    padding: 1% 1%;
+    overflow: hidden;
+}
+
+.contact-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+/* ==============================
+   Form Success Message
+============================== */
+.form-success-message {
+    display: none;
+    align-items: center;
+    gap: 12px;
+    grid-column: 1 / -1;
+    padding: 15px 20px;
+    margin-top: 5px;
+    background-color: #E8F5EE;
+    color: #198754;
+    border: 1px solid #B7E4C7;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-success-message.show {
+    display: flex;
+}
+
+.form-success-message i {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+
+/* ==============================
+   Responsive Design
+============================== */
+/* Tablets */
+@media (max-width: 992px) {
+    .contact-hero {
+        min-height: 120px;
+    }
+
+    .contact-form-section,
+    .working-hours-section {
+        padding: 60px 0;
+    }
+
+    .contact-form-wrapper {
+        max-width: 750px;
+        padding: 30px;
+    }
+
+    .working-hours-wrapper {
+        gap: 20px;
+    }
+
+    .working-hours-card,
+    .working-hours-info {
+        padding: 25px;
+    }
+
+    .working-hours-title h3 {
+        font-size: 19px;
+    }
+
+    .contact-banner {
+        height: 550px;
+    }
+}
+
+
+/* Small Tablets and Large Phones */
+@media (max-width: 768px) {
+    .contact-hero {
+        min-height: 110px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .contact-hero-content p {
+        font-size: 14px;
+    }
+
+    .contact-form-section,
+    .working-hours-section {
+        padding: 50px 0;
+    }
+
+    .contact-section-heading {
+        margin-bottom: 30px;
+    }
+
+    .contact-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .contact-section-heading p {
+        font-size: 14px;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .contact-submit-btn {
+        width: 100%;
+    }
+
+    .working-hours-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .working-hours-card,
+    .working-hours-info {
+        padding: 25px;
+    }
+
+    .contact-banner {
+        height: 400px;
+    }
+
+    .contact-banner img {
+        border-radius: 15px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+    .contact-hero {
+        min-height: 100px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 1.6rem;
+        margin-bottom: 4px;
+    }
+
+    .contact-hero-content p {
+        font-size: 12px;
+    }
+
+    .contact-form-section,
+    .working-hours-section {
+        padding: 40px 0;
+    }
+
+    .contact-section-heading {
+        margin-bottom: 25px;
+    }
+
+    .contact-section-heading > span {
+        font-size: 11px;
+        padding: 5px 14px;
+    }
+
+    .contact-section-heading h2 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .contact-section-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .contact-form-wrapper {
+        padding: 18px 15px;
+        border-radius: 12px;
+    }
+
+    .contact-form {
+        gap: 16px;
+    }
+
+    .form-group {
+        gap: 7px;
+    }
+
+    .form-group label {
+        font-size: 13px;
+    }
+
+    .form-group input {
+        height: 46px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+    .form-group textarea {
+        min-height: 130px;
+    }
+
+    .contact-submit-btn {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .working-hours-card,
+    .working-hours-info {
+        padding: 18px 15px;
+        border-radius: 12px;
+    }
+
+    .working-hours-title {
+        gap: 10px;
+        padding-bottom: 15px;
+    }
+
+    .working-hours-title > i {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .working-hours-title h3 {
+        font-size: 17px;
+    }
+
+    .working-hours-item {
+        gap: 8px;
+        padding: 15px 0;
+    }
+
+    .working-hours-item span {
+        font-size: 12px;
+    }
+
+    .working-hours-item strong {
+        font-size: 11px;
+        text-align: left;
+    }
+
+    .working-hours-status {
+        gap: 8px;
+        padding: 12px;
+        margin-top: 15px;
+    }
+
+    .working-hours-status span {
+        font-size: 11px;
+    }
+
+    .working-info-item {
+        gap: 12px;
+        padding: 10px 5px;
+    }
+
+    .working-info-item > i {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .working-info-item h4 {
+        font-size: 14px;
+    }
+
+    .working-info-item p {
+        font-size: 12px;
+    }
+
+    .contact-banner {
+        height: 250px;
+        padding: 2% 1%;
+    }
+
+    .contact-banner img {
+        border-radius: 12px;
+    }
+
+    .form-success-message {
+        gap: 8px;
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .form-success-message i {
+        font-size: 17px;
+    }
+}
